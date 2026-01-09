@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CESAL | Prevención de Phishing</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="hero">
+    <nav class="navbar">
+        <h1 class="logo">
+            <img src="img/logo-cesal.png" alt="CESAL">
+        </h1>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="#services">Servicios</a></li>
+            <li><a href="#training">Formación</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#about">Sobre nosotros</a></li>
+            <li><a href="#contact">Contacto</a></li>
+            <li>
+                <a href="https://127.0.0.1:3333" 
+                id="campaigns-btn"
+                style="display: none;"
+                target="_blank">
+                    Campañas
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <div class="hero-content">
+        <h2>Protección frente al phishing para pymes</h2>
+        <p>Simulaciones y formación práctica para reducir el riesgo humano.</p>
+        <a href="#contact" class="btn">Solicitar demo</a>
+    </div>
+</header>
+
+<section id="services" class="section">
+    <h2>Servicios</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Simulación de Phishing</h3>
+            <p>Campañas realistas para evaluar a tus empleados.</p>
+        </div>
+        <div class="card">
+            <h3>Formación Continua</h3>
+            <p>Cursos prácticos y actualizados sobre amenazas reales.</p>
+        </div>
+        <div class="card">
+            <h3>Reporting</h3>
+            <p>Informes claros para entender el nivel de riesgo.</p>
+        </div>
+    </div>
+</section>
+
+<section id="training" class="section light">
+    <h2>Formación</h2>
+    <div class="training-text">
+        <p>
+            El phishing es una técnica de ingeniería social cuyo objetivo es engañar al usuario
+            para que revele información sensible o realice acciones no autorizadas.
+        </p>
+
+        <p>
+            En la mayoría de los incidentes de seguridad, el factor humano se convierte en el
+            eslabón más frágil de la cadena, siendo el phishing uno de los ciberataques más
+            comunes y efectivos en la actualidad.
+        </p>
+
+        <p>
+            Por este motivo, en CESAL apostamos por la formación y concienciación continua
+            de los empleados mediante contenidos claros y prácticos, combinados con
+            simulaciones controladas de phishing. Este enfoque permite reforzar el
+            aprendizaje a partir de errores reales y reducir progresivamente el riesgo
+            asociado al uso del correo electrónico y otros canales de comunicación.
+        </p>
+
+        <p>
+            Hemos elaborado una guía de buenas prácticas orientada a empresas,
+            con recomendaciones básicas para prevenir ataques de phishing.
+        </p>
+    </div>
+
+            <a href="docs/buenas-practicas-phishing.pdf" 
+        class="btn" 
+        target="_blank">
+            Descargar guía en PDF
+        </a>
+</section>
+
+<section id="pricing" class="section">
+    <h2>Pricing</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Starter</h3>
+            <p class="price">200€ / mes</p>
+            <p>Simulación básica y reportes.</p>
+        </div>
+        <div class="card highlight">
+            <h3>Pro</h3>
+            <p class="price">350€ / mes</p>
+            <p>Formación + simulaciones avanzadas.</p>
+        </div>
+        <div class="card">
+            <h3>Enterprise</h3>
+            <p class="price">A medida</p>
+            <p>Solución completa y personalizada.</p>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="section light">
+    <h2>Sobre nosotros</h2>
+
+    <div class="about-wrapper">
+        <div class="about-text">
+            <p>
+                CESAL nace como una iniciativa desarrollada por dos estudiantes del ámbito
+                de la informática y la ciberseguridad, con el objetivo de abordar uno de los
+                principales problemas de seguridad actuales: el phishing.
+            </p>
+
+            <p>
+                Durante nuestra formación académica y el análisis de distintos casos reales,
+                identificamos que muchas pequeñas y medianas empresas carecen de recursos
+                técnicos y económicos para implementar soluciones de seguridad complejas,
+                quedando especialmente expuestas a ataques basados en ingeniería social.
+            </p>
+
+            <p>
+                Por este motivo, CESAL se plantea como una startup de pequeño tamaño,
+                enfocada en ofrecer una solución sencilla, automatizada y fácil de mantener,
+                centrada en la formación y concienciación de los empleados como primera
+                línea de defensa frente al phishing.
+            </p>
+
+            <p>
+                Nuestro enfoque prioriza la claridad, la cercanía y la mejora continua,
+                apostando por un modelo escalable que permita crecer progresivamente
+                sin perder el control técnico ni la calidad del servicio.
+            </p>
+        </div>
+
+        <div class="about-image">
+            <img src="img/about.jpeg" alt="Equipo CESAL">
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contacto</h2>
+
+    <div class="contact-wrapper">
+        <form class="contact-form">
+            <input type="text" placeholder="Nombre" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Mensaje"></textarea>
+            <button type="submit" class="btn">Enviar</button>
+        </form>
+
+        <div class="contact-image">
+            <img src="img/phishing.png" alt="Ilustración sobre phishing">
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 CESAL. Todos los derechos reservados.</p>
+</footer>
+
+<script>
+    const params = new URLSearchParams(window.location.search);
+
+    if (params.get("admin") === "true") {
+        document.getElementById("campaigns-btn").style.display = "inline";
+    }
+</script>
+
+</body>
+</html>
